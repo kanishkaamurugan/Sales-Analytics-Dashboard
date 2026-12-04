@@ -129,7 +129,7 @@ This project helps users understand business performance through interactive vis
 
 ## 👩‍💻 Author
 
-**Darshika**
+**KANISHKAA M R**
 
 Sales Analytics Dashboard Project
 
