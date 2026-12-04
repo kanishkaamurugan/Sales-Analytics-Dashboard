@@ -2,7 +2,7 @@
 
 ## 🌐 Live Website
 
-🚀 **https://sales-analytics-dashboardpro.streamlit.app/)](https://sales-analytics-dashboardpro.streamlit.app/**
+🚀 **https://sales-analytics-dashboardpro.streamlit.app/**
 
 Explore the interactive dashboard and analyze Superstore sales performance.
 
